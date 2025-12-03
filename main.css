@@ -1,0 +1,126 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box; /*a explicar...*/
+   /*color: #242625;c7cca*/
+   }
+
+ body{
+   font-family: sans-serif;
+   }
+
+ nav {
+   background-color: lightgrey;
+ }
+
+/*temporario*/
+
+ p, ul{
+      padding: 10px; 
+      }
+
+ ul{
+	 
+      padding: 20px;
+      margin: 10px;
+      display: flex;
+      list-style: none;
+      align: center;
+ }
+
+.list-items li{
+	margin: 4px;
+
+}
+ 
+
+ .list-items a{
+	 background-color: lightgrey;
+	 color: black;
+	 text-decoration: none;
+	 padding: 15px; 20px;
+	 border-radius:18px 18px;
+	 border-color: 0000;
+	 margin: 5px;
+	 justify-content: center;
+	 border-bottom: 2px solid #313b44;
+	 font-family: "monospace";
+	 text-transform: uppercase;
+ }
+
+.list-items a:hover {
+	color: white;
+	background-color: black;
+	border-bottom: 3px solid grey;
+	font-family: "monospace";
+	text-transform: uppercase;
+}
+
+ .main-container {
+      font-size: 16px;
+      padding: 20px;
+      margin: 20px 0px;
+      /*background-image: url("../resources/images/img2.jpg");*/
+      background-position: center center;
+      background-attachment: local;
+      color: white;
+      background-color: lightgrey;
+      }
+
+ 
+ .main_container {
+      background-color: white;
+     }
+
+ .main_container h3{
+      color: white;
+     }
+
+ .block{
+         /*display: inline;*/
+	 /*display: block;*/
+	 display: inline-block;
+ }
+
+ .banner{
+	 padding: 40px 20px 10px;
+	 width: 95%;
+	 height: 200px;
+	 background-color: white;
+	 color: white;
+	 border-radius: 20px 20px;
+	 margin: 40px;
+	 border: 2px solid lightblue;
+	 /* background-image: url("../resources/images/img7.jpg");*/
+	 background-image: linear-gradient(105deg, rgb(0 249 255/100%) 38%, rgb(51 56 57/100%) 90%);
+	 text-transform: uppercase;
+	 text-shadow:4px 4px 6px black;/*line, underline, overline*/
+	 box-shadow: 6px 6px 6px grey;
+ }
+
+ p{
+	 color: black;
+	 font-size: 1.4em;
+	 font-family: "monospace", Arial, sans-serif;
+	/* font-stretch: ultra-condensed;*/
+	 font-style: normal; /**/
+	 font-weight: lighter; /*bolder, lighter*//* valores de 100 a 900*/
+	 text-transform: capitalize; /*lowercase- minusc./ uppercase- maiusc./ capitalize- iniciais maiusculas*/
+	 text-decoration: none; /*underline, overline, line-through*/
+	 /*text-shadow: none; 4px 6px #28D784*/
+	 text-align: justify;
+	 line-height:1.5;
+	 letter-spacing: 0;
+	 word-spacing: 1px;
+	 text-indent: 30px;controla o recuo do paragrafo
+ }
+
+ section h1{
+	 font-size: 3em;
+	 text-align: center;
+	 text-shadow: 3px 3px 4px black;
+	 font-family: "monospace", Arial, sans-serif;
+	 color: black;
+	 text-transform: uppercase;
+ }
+ 
